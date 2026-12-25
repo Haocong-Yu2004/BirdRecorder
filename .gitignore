@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 打包产物
+/build/
+/dist/
+
+# 数据库
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# 密钥和本地配置
+.env
+.env.*
+!.env.example
+
+# 开发工具
+.idea/
+.vscode/
+.superpowers/
+
+# 日志和临时文件
+*.log
+/test_final_out.txt

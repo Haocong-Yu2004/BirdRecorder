@@ -1,0 +1,257 @@
+{
+  "started": "2026-10-03T14:30:52.435Z",
+  "executableSha256": "0c028010b38051ab8e0c42f581220b5f8645970fbe88d8c9e96bb423a55450e0",
+  "temporary": "C:\\Users\\YU\\AppData\\Local\\Temp\\BirdRecorder-packaged-bJn6LC",
+  "steps": [
+    {
+      "label": "Cold launch Python bridge ready",
+      "ok": true
+    },
+    {
+      "label": "Cold launch record list automatically loaded",
+      "ok": true
+    },
+    {
+      "label": "Python bridge ready",
+      "ok": true
+    },
+    {
+      "label": "Record list automatically loaded",
+      "ok": true
+    },
+    {
+      "label": "Three requested overview cards match database summary",
+      "ok": true
+    },
+    {
+      "label": "Shared Fairy Pitta logo loaded",
+      "ok": true
+    },
+    {
+      "label": "Logo and favicon use the same pixel-art master",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over #records-body",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over #records-table thead",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over .page-header",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over .sidebar",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-records-verified.png"
+    },
+    {
+      "label": "View an existing record",
+      "ok": true
+    },
+    {
+      "label": "Close record details",
+      "ok": true
+    },
+    {
+      "label": "New record form",
+      "ok": true
+    },
+    {
+      "label": "Notes text begins beyond the icon with at least 8px gap",
+      "ok": true
+    },
+    {
+      "label": "Bird lookup and adding species",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-editor-verified.png"
+    },
+    {
+      "label": "Save a new record and refresh list",
+      "ok": true
+    },
+    {
+      "label": "Open saved record for editing",
+      "ok": true
+    },
+    {
+      "label": "Update an existing record",
+      "ok": true
+    },
+    {
+      "label": "Statistics page loads",
+      "ok": true
+    },
+    {
+      "label": "Chart month: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "Chart quarter: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "Chart year: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "Chart day: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-statistics-verified.png"
+    },
+    {
+      "label": "Real pointer hover above a curve point shows detail",
+      "ok": true
+    },
+    {
+      "label": "Pale new-species bars, cumulative curve and all three hover detail values verified",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-statistics-hover-verified.png"
+    },
+    {
+      "label": "Species name opens a complete bird dossier",
+      "ok": true
+    },
+    {
+      "label": "Bird dossier dates, visit/place counts, history and Chinese conservation explanations verified",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-species-profile-verified.png"
+    },
+    {
+      "label": "Dossier history opens its original record",
+      "ok": true
+    },
+    {
+      "label": "Record details close back to dossier with focus restored",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-species-profile-small-verified.png"
+    },
+    {
+      "label": "Close bird dossier",
+      "ok": true
+    },
+    {
+      "label": "Keyboard opens bird dossier",
+      "ok": true
+    },
+    {
+      "label": "Escape closes dossier and restores species-button focus",
+      "ok": true
+    },
+    {
+      "label": "Dossier read failure hides stale content and offers retry",
+      "ok": true
+    },
+    {
+      "label": "Dossier retry recovers the real data",
+      "ok": true
+    },
+    {
+      "label": "Delete confirmation",
+      "ok": true
+    },
+    {
+      "label": "Delete record and refresh list",
+      "ok": true
+    },
+    {
+      "label": "Statistics refresh after deleting verification record",
+      "ok": true
+    },
+    {
+      "label": "Reopened dossier reflects record deletion",
+      "ok": true
+    }
+  ],
+  "consoleErrors": [],
+  "recordCount": 58,
+  "overview": {
+    "labels": [
+      "记录鸟种数",
+      "最后一次观鸟时间",
+      "观鸟总天数"
+    ],
+    "species": "77",
+    "lastDate": "2026-09-29",
+    "days": "965",
+    "firstDate": "2024-02-12"
+  },
+  "hoverTarget": "chart-svg",
+  "hoverDiagnostics": {
+    "redraws": 0,
+    "events": [
+      {
+        "x": 961.9351806640625,
+        "y": 465.89501953125,
+        "target": "svg"
+      }
+    ],
+    "pointerExpected": {
+      "x": 961.9351196289062,
+      "y": 465.8950095176697
+    },
+    "clientWidth": 1022,
+    "contentWidth": 997.8958740234375,
+    "viewBox": "0 0 998 300",
+    "tooltipVisible": true
+  },
+  "profile": {
+    "record_count": 6,
+    "location_count": 4,
+    "first_date": "2025-09-06",
+    "last_date": "2026-10-02",
+    "first_location": "麓湖",
+    "last_location": "桌面包验证地点已修改",
+    "invalid_date_count": 0
+  },
+  "resources": [
+    "styles.css",
+    "app.js",
+    "fairy-pitta.png",
+    "editor.js",
+    "profile.js",
+    "chart.js",
+    "fairy-pitta.png"
+  ],
+  "ok": true,
+  "originalFiles": [
+    {
+      "path": "bird_records.db",
+      "sha256": "13fca5e59af36ca5770a164fa64cdfd241a8d32bbd4d2fc45aa91e63fe0ab5ee",
+      "unchanged": true
+    },
+    {
+      "path": "dist/bird_records.db",
+      "sha256": "09544e76b1bd0c8c3500ca764ee40089dcb5c5cb051e8721b1b8f59989feacce",
+      "unchanged": true
+    },
+    {
+      "path": "dist/BirdRecorder.exe",
+      "sha256": "49c36d41fba008b6f49abc48b6afb9faa1006354c602210fa0d8fbdf96a199ab",
+      "unchanged": true
+    }
+  ],
+  "applicationLog": "2026-10-03 22:30:53,777 INFO Starting BirdRecorderWeb; database path: C:\\Users\\YU\\AppData\\Local\\Temp\\BirdRecorder-packaged-bJn6LC\\bird_records.db\r\n",
+  "finished": "2026-10-03T14:31:02.344Z"
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "exeResourceFrameCount": 7,
+  "icoSizes": [
+    [
+      16,
+      16
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "transparentMasterSize": [
+    1254,
+    1254
+  ],
+  "masterSha256": "abe69fb9c521835404e562ec72ea87778e5d531531b2e1dc1856cbf68ec76a1f",
+  "executableSha256": "0c028010b38051ab8e0c42f581220b5f8645970fbe88d8c9e96bb423a55450e0"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "dist/BirdRecorderWeb_v1.1.exe",
+    "exists": true,
+    "sha256": "c3f6666ef38b745fd108cc12cf9416b2c65344ff72a54a8502d1753f24c302a6"
+  },
+  {
+    "path": "dist/BirdRecorder.exe",
+    "exists": true,
+    "sha256": "49c36d41fba008b6f49abc48b6afb9faa1006354c602210fa0d8fbdf96a199ab"
+  },
+  {
+    "path": "bird_records.db",
+    "exists": false,
+    "sha256": null
+  },
+  {
+    "path": "dist/bird_records.db",
+    "exists": true,
+    "sha256": "085e3e0bdc9df5fc7d90ad844f4920b37c2e323354c53d5cd8792ae3c819b6ae"
+  }
+]

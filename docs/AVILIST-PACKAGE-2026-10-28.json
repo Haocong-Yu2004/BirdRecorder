@@ -1,0 +1,39 @@
+{
+  "executable": "dist/BirdRecorderWeb.exe",
+  "bytes": 32294897,
+  "buildTimeBeijing": "2026-10-28 00:19:22",
+  "sha256": "e2556609aa2958b372741fafd5652edcbc0bbcebeaa971287b37f37159c8a105",
+  "csvSha256": "601fdd15420e24dbaea8da366cad5aa8ceb57fa58cd91679a9abf30aaa3c0c71",
+  "bundledAssetsVerified": [
+    "resources/avilist-basic-33698-taxa.csv",
+    "bird_app/frontend/index.html",
+    "bird_app/frontend/styles.css",
+    "bird_app/frontend/app.js",
+    "bird_app/frontend/editor.js",
+    "bird_app/frontend/chart.js",
+    "bird_app/frontend/profile.js"
+  ],
+  "preservedFiles": [
+    {
+      "path": "dist/BirdRecorder.exe",
+      "sha256": "49c36d41fba008b6f49abc48b6afb9faa1006354c602210fa0d8fbdf96a199ab",
+      "unchanged": true
+    },
+    {
+      "path": "bird_records.db",
+      "sha256": "13fca5e59af36ca5770a164fa64cdfd241a8d32bbd4d2fc45aa91e63fe0ab5ee",
+      "unchanged": true
+    },
+    {
+      "path": "dist/bird_records.db",
+      "sha256": "dfb72b1fcb9edf4ea32f974fd564be6e4e5550d405652ada655019aa194a5ada",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/YU/Downloads/avilist-basic-33698-taxa.csv",
+      "sha256": "601fdd15420e24dbaea8da366cad5aa8ceb57fa58cd91679a9abf30aaa3c0c71",
+      "unchanged": true
+    }
+  ],
+  "runtimeSteps": 54
+}

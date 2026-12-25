@@ -1,0 +1,67 @@
+[
+  {
+    "file": "bird_app\\database.py",
+    "algorithm": "SHA256",
+    "sha256": "CA6CACDEB368DD3BC651919BC672DF5FAF9C9D3A62F87168AD68F5703ED0362B"
+  },
+  {
+    "file": "bird_app\\dates.py",
+    "algorithm": "SHA256",
+    "sha256": "83817E69EDA727DE409F88FC50344E8F548506B51EC295CEA46D4857C5E9835D"
+  },
+  {
+    "file": "bird_app\\names.py",
+    "algorithm": "SHA256",
+    "sha256": "EA86ED53215CF8F1AB4D9B4A0F8512C8E01F04D24A5542D6086374F67194671D"
+  },
+  {
+    "file": "bird_app\\ui\\main_window.py",
+    "algorithm": "SHA256",
+    "sha256": "F79D0481F4C0876A78F7D426E3233D79A321AD3F4027EE339782492819DB063D"
+  },
+  {
+    "file": "bird_app\\ui\\record_dialog.py",
+    "algorithm": "SHA256",
+    "sha256": "27A78E32C2EFE8C9D3F55FFA0D7EA5C5432A9093B73488562178021987B24179"
+  },
+  {
+    "file": "bird_app\\ui\\view_dialog.py",
+    "algorithm": "SHA256",
+    "sha256": "C0E149E6991589ADF4D7504C05C3A412838CB5D2F4743E45AB1ACDADA9758531"
+  },
+  {
+    "file": "tests\\test_data_consistency.py",
+    "algorithm": "SHA256",
+    "sha256": "58543A6488032B143D7F091B37F885A8A2BC300D1CFA24075DE5B297D0E75D74"
+  },
+  {
+    "file": "tests\\test_regressions.py",
+    "algorithm": "SHA256",
+    "sha256": "92D36C51BC8D6FD80C833573BDEDF3A590195C3E681FD25722F9D65D22AA824D"
+  },
+  {
+    "file": "build.ps1",
+    "algorithm": "SHA256",
+    "sha256": "DD7B05785593BBC04789310FD7623DADA4B3AA56A6EB4CD35C6B021CCB8A25E8"
+  },
+  {
+    "file": "BirdRecorder.spec",
+    "algorithm": "SHA256",
+    "sha256": "D2697E68642E4FE3DC6BFD429B7B333B32596D77A4262B10B3F7DDFBFFA708E9"
+  },
+  {
+    "file": "dist\\BirdRecorder.exe",
+    "algorithm": "SHA256",
+    "sha256": "49C36D41FBA008B6F49ABC48B6AFB9FAA1006354C602210FA0D8FBDF96A199AB"
+  },
+  {
+    "file": "docs\\FIXES-2026-10-02.md",
+    "algorithm": "SHA256",
+    "sha256": "B216311F1B9489F564672210E60B493FA04ED620CFEC8BE9C26806EF903A10C6"
+  },
+  {
+    "file": "docs\\REPAIR-HANDOFF-2026-10-02.md",
+    "algorithm": "SHA256",
+    "sha256": "39315860AE95A43B8813033794FA4AB700CD96A047FEE6FB157C45D799417615"
+  }
+]

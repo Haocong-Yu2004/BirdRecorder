@@ -1,0 +1,345 @@
+{
+  "started": "2026-11-03T09:13:15.128Z",
+  "executableSha256": "7c3d3e9b50e1de7c011645ea9eba0534d69a9c0957bbeb30fe5cda4f709a5300",
+  "temporary": "C:\\Users\\YU\\AppData\\Local\\Temp\\BirdRecorder-packaged-3U9mcv",
+  "steps": [
+    {
+      "label": "Cold launch Python bridge ready",
+      "ok": true
+    },
+    {
+      "label": "Cold launch record list automatically loaded",
+      "ok": true
+    },
+    {
+      "label": "Python bridge ready",
+      "ok": true
+    },
+    {
+      "label": "Record list automatically loaded",
+      "ok": true
+    },
+    {
+      "label": "Packaged AviList supports Chinese, English, scientific and blank-IUCN species",
+      "ok": true
+    },
+    {
+      "label": "Three requested overview cards match database summary",
+      "ok": true
+    },
+    {
+      "label": "Shared Fairy Pitta logo loaded",
+      "ok": true
+    },
+    {
+      "label": "Logo and favicon use the same pixel-art master",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over #records-body",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over #records-table thead",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over .page-header",
+      "ok": true
+    },
+    {
+      "label": "Global vertical wheel over .sidebar",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-records-verified.png"
+    },
+    {
+      "label": "View an existing record",
+      "ok": true
+    },
+    {
+      "label": "Close record details",
+      "ok": true
+    },
+    {
+      "label": "New record form",
+      "ok": true
+    },
+    {
+      "label": "Notes text begins beyond the icon with at least 8px gap",
+      "ok": true
+    },
+    {
+      "label": "Merged legacy stonechat appears with Chinese-list source",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\merged-stonechat-search-verified.png"
+    },
+    {
+      "label": "Legacy stonechat can be selected from merged candidates",
+      "ok": true
+    },
+    {
+      "label": "Remove preview species without writing to the database",
+      "ok": true
+    },
+    {
+      "label": "English search displays AviList candidate and source",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\avilist-search-verified.png"
+    },
+    {
+      "label": "New global AviList species added from candidate",
+      "ok": true
+    },
+    {
+      "label": "Bird lookup and adding species",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-editor-verified.png"
+    },
+    {
+      "label": "Save a new record and refresh list",
+      "ok": true
+    },
+    {
+      "label": "Open saved record for editing",
+      "ok": true
+    },
+    {
+      "label": "Update an existing record",
+      "ok": true
+    },
+    {
+      "label": "Statistics page loads",
+      "ok": true
+    },
+    {
+      "label": "Protection cards match merged metadata: bunting and sandpiper both counted",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\merged-protection-cards-verified.png"
+    },
+    {
+      "label": "Saved global species opens its dossier",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\avilist-profile-verified.png"
+    },
+    {
+      "label": "Chart month: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "Chart quarter: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "Chart year: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "Chart day: readable labels, no overlap",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-statistics-verified.png"
+    },
+    {
+      "label": "National protection and non-LC badges match metadata; size/color match bird names",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-species-badges-verified.png"
+    },
+    {
+      "label": "Clicking a status badge opens its bird dossier",
+      "ok": true
+    },
+    {
+      "label": "Real pointer hover above a curve point shows detail",
+      "ok": true
+    },
+    {
+      "label": "Pale new-species bars, cumulative curve and all three hover detail values verified",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-statistics-hover-verified.png"
+    },
+    {
+      "label": "Species name opens a complete bird dossier",
+      "ok": true
+    },
+    {
+      "label": "Bird dossier dates, visit/place counts, history and Chinese conservation explanations verified",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-species-profile-verified.png"
+    },
+    {
+      "label": "Dossier history opens its original record",
+      "ok": true
+    },
+    {
+      "label": "Record details close back to dossier with focus restored",
+      "ok": true
+    },
+    {
+      "label": "screenshot",
+      "path": "F:\\YHC\\Codex\\bird\\docs\\images\\web-species-profile-small-verified.png"
+    },
+    {
+      "label": "Close bird dossier",
+      "ok": true
+    },
+    {
+      "label": "Keyboard opens bird dossier",
+      "ok": true
+    },
+    {
+      "label": "Escape closes dossier and restores species-button focus",
+      "ok": true
+    },
+    {
+      "label": "Dossier read failure hides stale content and offers retry",
+      "ok": true
+    },
+    {
+      "label": "Dossier retry recovers the real data",
+      "ok": true
+    },
+    {
+      "label": "Delete confirmation",
+      "ok": true
+    },
+    {
+      "label": "Delete record and refresh list",
+      "ok": true
+    },
+    {
+      "label": "Statistics refresh after deleting verification record",
+      "ok": true
+    },
+    {
+      "label": "Reopened dossier reflects record deletion",
+      "ok": true
+    }
+  ],
+  "consoleErrors": [],
+  "recordCount": 67,
+  "overview": {
+    "labels": [
+      "记录鸟种数",
+      "最后一次观鸟时间",
+      "观鸟总天数"
+    ],
+    "species": "127",
+    "lastDate": "2026-11-03",
+    "days": "996",
+    "firstDate": "2024-02-12"
+  },
+  "catalogue": {
+    "source": "AviList 2026 + 中国鸟类名录 v12.0",
+    "species_count": 11208,
+    "avilist_species_count": 11172,
+    "legacy_added_names": 36,
+    "warning": null,
+    "mapping_issues": 72
+  },
+  "protectionCounts": {
+    "level1": 2,
+    "level2": 19,
+    "firstLevelSpecies": [
+      "勺嘴鹬",
+      "黄胸鹀"
+    ]
+  },
+  "badges": {
+    "speciesWithBadges": 29,
+    "labels": [
+      "二级",
+      "NT",
+      "NR",
+      "一级",
+      "CR",
+      "VU",
+      "EN"
+    ]
+  },
+  "hoverTarget": "chart-svg",
+  "hoverDiagnostics": {
+    "redraws": 0,
+    "events": [
+      {
+        "x": 962.1199951171875,
+        "y": 511.4854431152344,
+        "target": "svg"
+      }
+    ],
+    "pointerExpected": {
+      "x": 962.1199951171875,
+      "y": 511.48543310165405
+    },
+    "clientWidth": 1022,
+    "contentWidth": 997.8958740234375,
+    "viewBox": "0 0 998 300",
+    "tooltipVisible": true
+  },
+  "profile": {
+    "record_count": 9,
+    "location_count": 7,
+    "first_date": "2025-09-06",
+    "last_date": "2026-11-03",
+    "first_location": "麓湖",
+    "last_location": "朱村",
+    "invalid_date_count": 0
+  },
+  "resources": [
+    "styles.css",
+    "app.js",
+    "fairy-pitta.png",
+    "editor.js",
+    "chart.js",
+    "profile.js",
+    "fairy-pitta.png"
+  ],
+  "ok": true,
+  "originalFiles": [
+    {
+      "path": "bird_records.db",
+      "sha256": null,
+      "unchanged": true
+    },
+    {
+      "path": "dist/bird_records.db",
+      "sha256": "085e3e0bdc9df5fc7d90ad844f4920b37c2e323354c53d5cd8792ae3c819b6ae",
+      "unchanged": true
+    },
+    {
+      "path": "dist/BirdRecorder.exe",
+      "sha256": "49c36d41fba008b6f49abc48b6afb9faa1006354c602210fa0d8fbdf96a199ab",
+      "unchanged": true
+    }
+  ],
+  "applicationLog": "2026-11-03 17:13:17,887 INFO Starting BirdRecorderWeb; database path: C:\\Users\\YU\\AppData\\Local\\Temp\\BirdRecorder-packaged-3U9mcv\\bird_records.db\r\n",
+  "finished": "2026-11-03T09:13:28.854Z"
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>观鸟记录</title>
+  <link rel="icon" type="image/png" href="assets/fairy-pitta.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-bird" viewBox="0 0 24 24"><path d="M3 14c4-1 6-5 8-9 1 4 4 6 9 6l-4 3 4 2c-5 1-9 0-12-2l-5 4v-4Z"/><path d="M11 10h.01"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 14l4-4 4 3 6-7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M14 2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9z"/><path d="M14 2v7h7M8 14h8M8 18h8"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2m3 0-1 14H6L5 6m4 4v6m6-6v6"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.6-2L20 12M4 12l2.8 5a7 7 0 0 0 11.6-2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3ZM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#records" aria-label="观鸟记录首页">
+        <span class="brand-mark"><img src="assets/fairy-pitta.png" alt="仙八色鸫头像"></span>
+        <span><strong>观鸟记录</strong><small>WILD NOTES</small></span>
+      </a>
+      <div class="side-caption">工作空间</div>
+      <nav class="nav-list">
+        <button id="nav-records" class="nav-item is-active" type="button" data-page="records">
+          <svg><use href="#i-list"/></svg><span>观鸟记录</span><span class="nav-count" id="nav-record-count">—</span>
+        </button>
+        <button id="nav-stats" class="nav-item" type="button" data-page="stats">
+          <svg><use href="#i-chart"/></svg><span>数据统计</span>
+        </button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-note">
+        <span class="online-dot"></span>
+        <span>数据保存在本地</span>
+      </div>
+      <div class="sidebar-foot">记录每次野外相遇</div>
+    </aside>
+
+    <main class="main-content">
+      <section id="records-page" class="page is-current" aria-labelledby="records-title">
+        <header class="page-header">
+          <div>
+            <div class="eyebrow"><svg><use href="#i-bird"/></svg> FIELD JOURNAL</div>
+            <h1 id="records-title">观鸟记录</h1>
+            <p class="page-subtitle">把每一次相遇，留在这里。</p>
+          </div>
+          <button id="new-record" class="button button-primary" type="button">
+            <svg><use href="#i-plus"/></svg><span>新建记录</span>
+          </button>
+        </header>
+
+        <section class="summary-grid" aria-label="记录概览">
+          <article class="summary-card"><span class="summary-icon mint"><svg><use href="#i-bird"/></svg></span><span class="summary-copy"><small>记录鸟种数</small><strong id="summary-species">—</strong></span><span class="summary-unit">种</span></article>
+          <article class="summary-card"><span class="summary-icon sage"><svg><use href="#i-calendar"/></svg></span><span class="summary-copy"><small>最后一次观鸟时间</small><strong id="summary-last-date" class="summary-date">—</strong></span></article>
+          <article class="summary-card"><span class="summary-icon cream"><svg><use href="#i-spark"/></svg></span><span class="summary-copy"><small>观鸟总天数</small><strong id="summary-days">—</strong></span><span class="summary-unit">天</span></article>
+        </section>
+
+        <section class="records-panel" aria-label="观鸟记录列表">
+          <div class="panel-toolbar">
+            <div><h2>最近行程</h2><span id="records-count-label" class="quiet-label">正在载入记录…</span></div>
+            <label class="search-box"><svg><use href="#i-search"/></svg><input id="record-search" type="search" placeholder="搜索地点或鸟种" autocomplete="off"><kbd>⌕</kbd></label>
+          </div>
+          <div id="records-error" class="inline-state is-hidden" role="alert"><span></span><button id="records-retry" class="text-button" type="button">重试</button></div>
+          <div id="records-empty" class="empty-state is-hidden"><span class="empty-icon"><img class="bird-avatar" src="assets/fairy-pitta.png" alt=""></span><h3>还没有观鸟记录</h3><p>从第一次出发开始，收集你的野外相遇。</p><button class="button button-primary" type="button" data-create-record><svg><use href="#i-plus"/></svg>添加第一条记录</button></div>
+          <div id="records-table-wrap" class="table-wrap">
+            <table id="records-table" class="data-table records-table">
+              <colgroup><col data-col="no" class="width-number"><col data-col="location" class="width-location"><col data-col="date" class="width-date"><col data-col="species" class="width-species"><col data-col="equipment" class="width-equipment"><col data-col="actions" class="width-actions"></colgroup>
+              <thead><tr><th class="th-number">#</th><th><button class="sort-button" data-sort="location" type="button">地点 <span></span></button><span class="col-resize" aria-hidden="true"></span></th><th><button class="sort-button" data-sort="date" type="button">日期 <span></span></button><span class="col-resize" aria-hidden="true"></span></th><th><button class="sort-button" data-sort="species" type="button">鸟种 <span></span></button><span class="col-resize" aria-hidden="true"></span></th><th><button class="sort-button" data-sort="equipment" type="button">器材 <span></span></button><span class="col-resize" aria-hidden="true"></span></th><th>操作</th></tr></thead>
+              <tbody id="records-body"></tbody>
+            </table>
+          </div>
+          <footer class="table-footer"><span id="records-footer">—</span><span>最近的记录排在前面</span></footer>
+        </section>
+        <footer class="page-foot">每一份记录，都是与自然相遇的证据。</footer>
+      </section>
+
+      <section id="stats-page" class="page" aria-labelledby="stats-title" hidden>
+        <header class="page-header stats-header">
+          <div><div class="eyebrow"><svg><use href="#i-chart"/></svg> YOUR DISCOVERIES</div><h1 id="stats-title">数据统计</h1><p class="page-subtitle">看看这些年，你遇见了多少生命。</p></div>
+          <label class="select-wrap"><span>统计周期</span><select id="granularity"><option value="day">按天</option><option value="month">按月</option><option value="quarter">按季度</option><option value="year">按年</option></select></label>
+        </header>
+        <div id="stats-error" class="inline-state is-hidden" role="alert"><span></span><button id="stats-retry" class="text-button" type="button">重试</button></div>
+        <section id="stats-cards" class="stats-grid" aria-label="统计概览">
+          <article class="stat-card"><span>历史鸟种</span><strong id="stat-species">—</strong><small>种不同的鸟类</small></article>
+          <article class="stat-card"><span>观鸟行程</span><strong id="stat-records">—</strong><small>次野外记录</small></article>
+          <article class="stat-card"><span>国家一级保护</span><strong id="stat-level1">—</strong><small>种被记录</small><i class="stat-dot dot-amber"></i></article>
+          <article class="stat-card"><span>国家二级保护</span><strong id="stat-level2">—</strong><small>种被记录</small><i class="stat-dot dot-green"></i></article>
+        </section>
+        <section class="chart-panel">
+          <div class="panel-toolbar chart-toolbar"><div><h2>鸟种发现趋势</h2><span id="timeline-subtitle" class="quiet-label">随时间积累的观察</span></div><div class="chart-legend"><span><i class="legend-dot legend-period"></i>本期新发现</span><span><i class="legend-dot legend-total"></i>累计鸟种</span></div></div>
+          <div id="timeline-chart" class="chart-container" role="region" aria-label="按所选时间粒度显示的新发现及累计鸟种曲线"></div>
+          <div id="timeline-warning" class="timeline-warning is-hidden" role="status"></div>
+        </section>
+        <section class="species-panel">
+          <div class="panel-toolbar"><div><h2>鸟种记录详情</h2><span id="species-stats-label" class="quiet-label">点击鸟名，打开一鸟一档</span></div><span class="table-hint">选择表头可排序</span></div>
+          <div id="species-stats-empty" class="empty-small is-hidden">还没有可展示的鸟种详情。</div>
+          <div class="table-wrap stats-table-wrap"><table class="data-table stats-table"><thead><tr><th><button class="stats-sort" data-stats-sort="name" type="button">鸟类名称 <span></span></button></th><th><button class="stats-sort" data-stats-sort="count" type="button">记录次数 <span></span></button></th><th><button class="stats-sort" data-stats-sort="date" type="button">加新日期 <span></span></button></th><th><button class="stats-sort" data-stats-sort="place" type="button">加新地点 <span></span></button></th></tr></thead><tbody id="stats-body"></tbody></table></div>
+        </section>
+        <footer class="page-foot"><span id="checklist-source">鸟种名称按统一口径合并；无效日期会从时间曲线中略过。</span></footer>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="profile-dialog" class="record-dialog profile-dialog" aria-labelledby="profile-title">
+    <div class="profile-shell">
+      <header class="dialog-header"><div><p class="profile-kicker">一鸟一档</p><h2 id="profile-title">鸟种档案</h2><p id="profile-identity"></p></div><button id="profile-close" class="icon-button" type="button" aria-label="关闭鸟种档案"><svg><use href="#i-close"/></svg></button></header>
+      <div id="profile-content" class="dialog-content">
+        <p id="profile-loading" class="empty-small" role="status">正在整理这个鸟种的观察记录…</p>
+        <div id="profile-error" class="inline-state is-hidden" role="alert"><span id="profile-error-text"></span><button id="profile-retry" class="button button-quiet" type="button">重试</button></div>
+        <div id="profile-body" class="is-hidden">
+          <section class="profile-overview" aria-label="个人观察概览">
+            <div><span>首次观察</span><strong id="profile-first"></strong><small id="profile-first-place"></small></div>
+            <div><span>最近观察</span><strong id="profile-last"></strong><small id="profile-last-place"></small></div>
+            <div><span>记录次数</span><strong><span id="profile-count"></span><em>次</em></strong><small>每次行程只计一次</small></div>
+            <div><span>观察地点</span><strong><span id="profile-place-count"></span><em>处</em></strong><small>按已填写的地点名称统计</small></div>
+          </section>
+          <section class="profile-section profile-conservation" aria-labelledby="profile-conservation-title">
+            <h3 id="profile-conservation-title">保护与风险等级</h3>
+            <div class="profile-conservation-grid"><div><span class="profile-note-label">国家保护等级</span><strong id="profile-protection"></strong><p id="profile-protection-copy"></p></div><div><span class="profile-note-label">IUCN 全球灭绝风险</span><strong id="profile-risk"></strong><p id="profile-risk-copy"></p></div></div>
+            <p id="profile-source" class="profile-source"></p>
+          </section>
+          <section class="profile-section" aria-labelledby="profile-locations-title"><h3 id="profile-locations-title">在哪里遇见过</h3><ul id="profile-locations" class="profile-locations"></ul><p id="profile-locations-empty" class="profile-no-note is-hidden">历史记录没有填写地点。</p></section>
+          <section class="profile-section" aria-labelledby="profile-history-title"><div class="profile-section-heading"><h3 id="profile-history-title">历次相遇</h3><span id="profile-history-count"></span></div><p class="profile-history-hint">下方笔记来自对应行程，可能包含其他鸟种的观察。</p><p id="profile-date-warning" class="timeline-warning is-hidden" role="status"></p><ol id="profile-history" class="profile-history"></ol></section>
+        </div>
+      </div>
+      <footer class="dialog-footer"><span class="profile-footer-copy">档案随观鸟记录自动更新</span><button id="profile-done" class="button button-primary" type="button">关闭档案</button></footer>
+    </div>
+  </dialog>
+
+  <dialog id="record-dialog" class="record-dialog">
+    <form id="record-form" novalidate>
+      <header class="dialog-header"><div><div id="dialog-kicker" class="eyebrow">FIELD NOTE</div><h2 id="dialog-title">新建观鸟记录</h2><p id="dialog-subtitle">记下地点、时间与遇见的鸟类。</p></div><button id="dialog-close" class="icon-button" type="button" aria-label="关闭"><svg><use href="#i-close"/></svg></button></header>
+      <div class="dialog-content">
+        <div id="edit-photo-row" class="photo-row"><span class="photo-hint">有照片？可以读取拍摄日期和器材。</span><button id="photo-import" class="button button-secondary" type="button"><svg><use href="#i-camera"/></svg>从照片读取</button></div>
+        <div class="form-grid form-grid-two">
+          <label class="field"><span>观鸟地点 <b>*</b></span><div class="input-icon"><svg><use href="#i-pin"/></svg><input id="location-input" name="location" maxlength="500" autocomplete="off" placeholder="例如：北京 · 奥林匹克森林公园" required></div></label>
+          <label class="field"><span>观鸟日期 <b>*</b></span><div class="input-icon"><svg><use href="#i-calendar"/></svg><input id="date-input" name="date" maxlength="80" autocomplete="off" placeholder="YYYY-MM-DD" required></div></label>
+        </div>
+        <label class="field"><span>摄影器材</span><div class="input-icon"><svg><use href="#i-camera"/></svg><input id="equipment-input" name="equipment" maxlength="500" autocomplete="off" placeholder="相机与镜头，可留空"></div></label>
+        <label class="field"><span>观察笔记</span><div class="textarea-icon"><svg><use href="#i-note"/></svg><textarea id="notes-input" name="notes" maxlength="10000" rows="3" placeholder="天气、环境或这次观察的特别之处…"></textarea></div></label>
+        <section class="species-editor" aria-labelledby="species-heading">
+          <div class="section-heading"><div><h3 id="species-heading">遇见的鸟</h3><p id="species-count">还未添加鸟种</p></div><span class="species-heading-mark"><svg><use href="#i-bird"/></svg></span></div>
+          <div id="species-entry" class="species-entry"><label class="species-search"><svg><use href="#i-search"/></svg><input id="species-input" autocomplete="off" aria-label="以中文、英文或学名搜索鸟类名录" aria-controls="species-candidates" aria-autocomplete="list" placeholder="输入中文、英文或学名搜索 AviList"></label><button id="species-add" class="button button-secondary" type="button"><svg><use href="#i-plus"/></svg>添加名称</button></div>
+          <div id="species-candidates" class="candidate-list is-hidden" role="listbox" aria-label="鸟类名录候选"></div>
+          <div id="species-list" class="species-list"></div>
+          <div id="form-message" class="form-message is-hidden" role="status"></div>
+        </section>
+      </div>
+      <footer class="dialog-footer"><span class="required-hint"><b>*</b> 为必填项</span><div class="dialog-actions"><button id="cancel-record" class="button button-quiet" type="button">取消</button><button id="save-record" class="button button-primary" type="submit"><svg><use href="#i-plus"/></svg><span>保存记录</span></button></div></footer>
+    </form>
+  </dialog>
+
+  <dialog id="confirm-dialog" class="confirm-dialog"><div class="confirm-icon"><svg><use href="#i-trash"/></svg></div><h2 id="confirm-title">删除这条记录？</h2><p id="confirm-copy">这项操作会一并删除相关鸟种信息。</p><div class="confirm-actions"><button id="confirm-cancel" class="button button-quiet" type="button">取消</button><button id="confirm-accept" class="button button-danger" type="button">删除记录</button></div></dialog>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="startup-error" class="startup-error is-hidden" role="alert"><div class="startup-card"><span class="startup-mark"><img class="bird-avatar" src="assets/fairy-pitta.png" alt=""></span><h1>本地服务未就绪</h1><p>请确认此窗口由 BirdRecorderWeb 启动并重新打开。如果问题仍然存在，请检查本机日志。</p></div></div>
+</body>
+</html>

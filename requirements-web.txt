@@ -1,0 +1,21 @@
+# Runtime used by the local Windows HTML desktop interface.
+pywebview==6.2.1
+pythonnet==3.1.0
+clr_loader==0.3.1
+proxy_tools==0.1.0
+bottle==0.13.4
+typing_extensions==4.15.0
+cffi==2.1.0
+pycparser==2.22
+
+# Existing project data, bird-list and photo metadata dependencies.
+xlrd==1.2.0
+ExifRead==3.5.1
+# Existing single-file application builder.
+pyinstaller==6.20.0
+pyinstaller-hooks-contrib==2026.5
+altgraph==0.17.5
+packaging==26.2
+pefile==2024.8.26
+pywin32-ctypes==0.2.2
+setuptools==70.2.0

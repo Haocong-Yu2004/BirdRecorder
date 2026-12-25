@@ -1,0 +1,22 @@
+[
+  {
+    "path": "dist/BirdRecorderWeb.exe",
+    "sha256": "A24AEC245AE3BEC1E28173FF02C7E511DFAD0C07B393EBE11E10A644BE9D7E42",
+    "bytes": 31782896
+  },
+  {
+    "path": "dist/BirdRecorder.exe",
+    "sha256": "49C36D41FBA008B6F49ABC48B6AFB9FAA1006354C602210FA0D8FBDF96A199AB",
+    "bytes": 53545656
+  },
+  {
+    "path": "bird_records.db",
+    "sha256": "13FCA5E59AF36CA5770A164FA64CDFD241A8D32BBD4D2FC45AA91E63FE0AB5EE",
+    "bytes": 24576
+  },
+  {
+    "path": "dist/bird_records.db",
+    "sha256": "09544E76B1BD0C8C3500CA764EE40089DCB5C5CB051E8721B1B8F59989FEACCE",
+    "bytes": 49152
+  }
+]

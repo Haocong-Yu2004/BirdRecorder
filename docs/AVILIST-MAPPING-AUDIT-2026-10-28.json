@@ -1,0 +1,504 @@
+{
+  "catalogue": {
+    "source": "AviList（用户提供的 CSV）",
+    "species_count": 11172,
+    "warning": null,
+    "mapping_issues": 72
+  },
+  "summary": {
+    "legacy_unmatched": 16,
+    "name_changed": 20,
+    "taxonomy_changed": 36
+  },
+  "issues": [
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "美洲绿翅鸭",
+      "old_scientific": "Anas carolinensis"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "雉鸡",
+      "new_name": "环颈雉",
+      "scientific": "Phasianus colchicus"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "暴雪鹱",
+      "new_name": "暴风鹱",
+      "scientific": "Fulmarus glacialis"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "绿鹭",
+      "old_scientific": "Butorides striata",
+      "new_scientific": [
+        "butoridesatricapilla"
+      ]
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "紫水鸡",
+      "old_scientific": "Porphyrio poliocephalus"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "黑背紫水鸡",
+      "old_scientific": "Porphyrio indicus"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "金眶鸻",
+      "old_scientific": "Charadrius dubius",
+      "new_scientific": [
+        "thinornisdubius"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "长嘴剑鸻",
+      "old_scientific": "Charadrius placidus",
+      "new_scientific": [
+        "thinornisplacidus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "白燕鸥",
+      "old_scientific": "Gygis alba",
+      "new_scientific": [
+        "gygiscandida"
+      ]
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "须浮鸥",
+      "new_name": "灰翅浮鸥",
+      "scientific": "Chlidonias hybrida"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "西伯利亚银鸥",
+      "new_name": "织女银鸥",
+      "scientific": "Larus vegae"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黑颏果鸠",
+      "old_scientific": "Ptilinopus leclancheri",
+      "new_scientific": [
+        "ramphiculusleclancheri"
+      ]
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "毛腿雕鸮",
+      "new_name": "日本毛腿渔鸮",
+      "scientific": "Ketupa blakistoni"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "白腰雨燕",
+      "new_name": "Apus pacificus",
+      "scientific": "Apus pacificus"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "华西白腰雨燕",
+      "old_scientific": "Apus salimalii"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "印支白腰雨燕",
+      "old_scientific": "Apus cooki"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "小白腰雨燕",
+      "old_scientific": "Apus nipalensis",
+      "new_scientific": [
+        "apusaffinis"
+      ]
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "赤红山椒鸟",
+      "old_scientific": "Pericrocotus speciosus"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "青藏楔尾伯劳",
+      "old_scientific": "Lanius giganteu",
+      "new_scientific": [
+        "laniusgiganteus"
+      ]
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "小嘴乌鸦",
+      "new_name": "Corvus corone",
+      "scientific": "Corvus corone"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "冠小嘴乌鸦",
+      "old_scientific": "Corvus cornix"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "丛林鸦",
+      "old_scientific": "Corvus levaillantii"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黄腹山雀",
+      "old_scientific": "Pardaliparus venustulus",
+      "new_scientific": [
+        "periparusvenustulus"
+      ]
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "日本云雀",
+      "old_scientific": "Alauda japonica"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黑头鹎",
+      "old_scientific": "Brachypodius melanocephalos",
+      "new_scientific": [
+        "microtarsusmelanocephalos"
+      ]
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "棕额长尾山雀",
+      "new_name": "棕额长尾山雀/缅甸长尾山雀/黑眉长尾山雀",
+      "scientific": "Aegithalos iouschistos"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "黑眉长尾山雀",
+      "old_scientific": "Aegithalos bonvaloti"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "黄腹柳莺",
+      "new_name": "黄腹柳莺/华西柳莺",
+      "scientific": "Phylloscopus affinis"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "华西柳莺",
+      "old_scientific": "Phylloscopus occisinensis"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "东方叽喳柳莺",
+      "new_name": "中亚叽喳柳莺",
+      "scientific": "Phylloscopus sindianus"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "红额穗鹛",
+      "new_name": "黄喉穗鹛/红额穗鹛",
+      "scientific": "Cyanoderma rufifrons"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "剑嘴鹛",
+      "new_name": "细嘴钩嘴鹛",
+      "scientific": "Pomatorhinus superciliaris"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "棕臀噪鹛",
+      "new_name": "栗臀噪鹛",
+      "scientific": "Pterorhinus gularis"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "沙白喉林莺",
+      "old_scientific": "Curruca minula"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "白喉林莺",
+      "new_name": "白喉林莺/沙白喉林莺/休氏白喉林莺",
+      "scientific": "Curruca curruca"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "休氏白喉林莺",
+      "old_scientific": "Curruca althaea"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "鹪鹩",
+      "old_scientific": "Troglodytes troglodytes",
+      "new_scientific": [
+        "nannustroglodytes"
+      ]
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "旋木雀",
+      "new_name": "欧亚旋木雀",
+      "scientific": "Certhia familiaris"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "灰头椋鸟",
+      "new_name": "Sturnia malabarica",
+      "scientific": "Sturnia malabarica"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "白冠燕尾",
+      "old_scientific": "Enicurus leschenaulti",
+      "new_scientific": [
+        "enicurussinensis"
+      ]
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "东亚石䳭",
+      "old_scientific": "Saxicola stejnegeri"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "黑喉石䳭",
+      "new_name": "Saxicola maurus",
+      "scientific": "Saxicola maurus"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "黄冠橙腹叶鹎",
+      "new_name": "橙腹叶鹎",
+      "scientific": "Chloropsis hardwickii"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "橙腹叶鹎",
+      "old_scientific": "Chloropsis lazulina",
+      "new_scientific": [
+        "chloropsishardwickii"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "厚嘴啄花鸟",
+      "old_scientific": "Dicaeum agile",
+      "new_scientific": [
+        "pachyglossaagilis"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黄臀啄花鸟",
+      "old_scientific": "Dicaeum chrysorrheum",
+      "new_scientific": [
+        "pachyglossachrysorrhea"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黄腹啄花鸟",
+      "old_scientific": "Dicaeum melanozanthum",
+      "new_scientific": [
+        "pachyglossamelanozantha"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黄腹花蜜鸟",
+      "old_scientific": "Cinnyris jugularis",
+      "new_scientific": [
+        "cinnyrisornatus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "红眉朱雀",
+      "old_scientific": "Carpodacus pulcherrimus",
+      "new_scientific": [
+        "carpodacusdavidianus",
+        "carpodacuspulcherrimus"
+      ]
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "点翅朱雀",
+      "new_name": "淡腹点翅朱雀",
+      "scientific": "Carpodacus verreauxii"
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "中华长尾雀",
+      "old_scientific": "Carpodacus lepidus"
+    },
+    {
+      "reason": "name_changed",
+      "old_name": "白腰朱顶雀",
+      "new_name": "白腰朱顶雀/极北朱顶雀/小白腰朱顶雀",
+      "scientific": "Acanthis flammea"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "红额金翅雀",
+      "old_scientific": "Carduelis carduelis",
+      "new_scientific": [
+        "cardueliscaniceps"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "凤头鹀",
+      "old_scientific": "Emberiza lathami",
+      "new_scientific": [
+        "melophuslathami"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "蓝鹀",
+      "old_scientific": "Emberiza siemsseni",
+      "new_scientific": [
+        "schoeniclussiemsseni"
+      ]
+    },
+    {
+      "reason": "legacy_unmatched",
+      "old_name": "西南灰眉岩鹀",
+      "old_scientific": "Emberiza yunnanensis"
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "白眉鹀",
+      "old_scientific": "Emberiza tristrami",
+      "new_scientific": [
+        "schoeniclustristrami"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "小鹀",
+      "old_scientific": "Emberiza pusilla",
+      "new_scientific": [
+        "schoenicluspusillus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黄眉鹀",
+      "old_scientific": "Emberiza chrysophrys",
+      "new_scientific": [
+        "schoenicluschrysophrys"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "田鹀",
+      "old_scientific": "Emberiza rustica",
+      "new_scientific": [
+        "schoeniclusrusticus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黄喉鹀",
+      "old_scientific": "Emberiza elegans",
+      "new_scientific": [
+        "schoenicluselegans"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黄胸鹀",
+      "old_scientific": "Emberiza aureola",
+      "new_scientific": [
+        "schoeniclusaureolus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "栗鹀",
+      "old_scientific": "Emberiza rutila",
+      "new_scientific": [
+        "schoeniclusrutilus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "黑头鹀",
+      "old_scientific": "Emberiza melanocephala",
+      "new_scientific": [
+        "melophusmelanocephalus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "褐头鹀",
+      "old_scientific": "Emberiza bruniceps",
+      "new_scientific": [
+        "melophusbruniceps"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "硫黄鹀",
+      "old_scientific": "Emberiza sulphurata",
+      "new_scientific": [
+        "schoeniclussulphuratus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "灰头鹀",
+      "old_scientific": "Emberiza spodocephala",
+      "new_scientific": [
+        "schoeniclusspodocephalus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "日本灰头鹀",
+      "old_scientific": "Emberiza personata",
+      "new_scientific": [
+        "schoenicluspersonatus"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "灰鹀",
+      "old_scientific": "Emberiza variabilis",
+      "new_scientific": [
+        "schoeniclusvariabilis"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "苇鹀",
+      "old_scientific": "Emberiza pallasi",
+      "new_scientific": [
+        "schoenicluspallasi"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "红颈苇鹀",
+      "old_scientific": "Emberiza yessoensis",
+      "new_scientific": [
+        "schoeniclusyessoensis"
+      ]
+    },
+    {
+      "reason": "taxonomy_changed",
+      "old_name": "芦鹀",
+      "old_scientific": "Emberiza schoeniclus",
+      "new_scientific": [
+        "schoeniclusschoeniclus"
+      ]
+    }
+  ]
+}

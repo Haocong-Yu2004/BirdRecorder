@@ -1,0 +1,23 @@
+{
+  "executable": "dist/BirdRecorderWeb.exe",
+  "bytes": 31789005,
+  "buildTimeBeijing": "2026-10-03 22:27:29",
+  "sha256": "0C028010B38051AB8E0C42F581220B5F8645970FBE88D8C9E96BB423A55450E0",
+  "preservedFiles": [
+    {
+      "path": "dist/BirdRecorder.exe",
+      "sha256": "49C36D41FBA008B6F49ABC48B6AFB9FAA1006354C602210FA0D8FBDF96A199AB",
+      "unchanged": true
+    },
+    {
+      "path": "bird_records.db",
+      "sha256": "13FCA5E59AF36CA5770A164FA64CDFD241A8D32BBD4D2FC45AA91E63FE0AB5EE",
+      "unchanged": true
+    },
+    {
+      "path": "dist/bird_records.db",
+      "sha256": "09544E76B1BD0C8C3500CA764EE40089DCB5C5CB051E8721B1B8F59989FEACCE",
+      "unchanged": true
+    }
+  ]
+}

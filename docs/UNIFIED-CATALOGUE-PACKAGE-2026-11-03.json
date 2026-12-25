@@ -1,0 +1,20 @@
+{
+  "executable": "F:\\YHC\\Codex\\bird\\dist\\BirdRecorderWeb_v1.2.exe",
+  "sha256": "FF7B050BC5E454BD1EE7A52FD6076D278B7C7F9089E357BA9B4C0D269A368465",
+  "bytes": 32294717,
+  "published": "2026-11-03T21:09:00.3141082+08:00",
+  "runtimeReport": "docs/UNIFIED-CATALOGUE-VERIFICATION-2026-11-03.json",
+  "runtimeSteps": 65,
+  "unitTests": 56,
+  "unitTestsPassed": true,
+  "databaseUnchanged": true,
+  "databaseSha256": "085E3E0BDC9DF5FC7D90AD844F4920B37C2E323354C53D5CD8792AE3C819B6AE",
+  "protectionCounts": {
+    "level1": 2,
+    "level2": 19,
+    "firstLevelSpecies": [
+      "勺嘴鹬",
+      "黄胸鹀"
+    ]
+  }
+}

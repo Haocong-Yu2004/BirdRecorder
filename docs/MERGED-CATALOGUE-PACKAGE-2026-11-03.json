@@ -1,0 +1,16 @@
+{
+  "path": "F:\\YHC\\Codex\\bird\\dist\\BirdRecorderWeb_v1.1.exe",
+  "bytes": 32294629,
+  "buildTime": "2026-11-03 17:12:18",
+  "sha256": "7C3D3E9B50E1DE7C011645EA9EBA0534D69A9C0957BBEB30FE5CDA4F709A5300",
+  "protection": {
+    "level1": 2,
+    "level2": 19,
+    "firstLevelSpecies": [
+      "勺嘴鹬",
+      "黄胸鹀"
+    ]
+  },
+  "steps": 60,
+  "databaseUnchanged": true
+}
