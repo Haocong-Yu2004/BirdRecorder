@@ -1,5 +1,7 @@
 # 观鸟记录管理器
 
+简体中文 | [English](README.en.md)
+
 一款本地优先的 Windows 观鸟记录桌面程序。它把每次野外观察、鸟种名录、保护等级、时间趋势和“一鸟一档”放在同一个界面里，数据保存在本机 SQLite 数据库中。
 
 当前主界面采用 **Python + pywebview（Edge WebView2）+ HTML/CSS/JavaScript**，已经不再使用 Qt 绘制。仓库中仍保留旧版 PyQt5 实现，仅用于兼容和历史参考。
